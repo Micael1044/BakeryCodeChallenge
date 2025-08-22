@@ -1,0 +1,26 @@
+$color-black: #343434;
+$color-light-gray: #939393;
+$color-red: #FF1A1A;
+$color-blue: #0296f2;
+
+$screen-sm: 576px;
+$screen-md: 768px;
+$screen-lg: 992px;
+
+@mixin sm {
+   @media (max-width: #{$screen-sm}) {
+       @content;
+   }
+}
+
+@mixin md {
+   @media (max-width: #{$screen-md}) {
+       @content;
+   }
+}
+
+@mixin lg {
+   @media (max-width: #{$screen-lg}) {
+       @content;
+   }
+}

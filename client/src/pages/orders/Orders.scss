@@ -1,0 +1,121 @@
+@import "../../styles/variables.scss";
+
+
+.p-orders {
+    margin: 6rem;
+    padding: 2em;
+    border-radius: 50px;
+    box-shadow: 15px 20px 50px 15px #b2c2dceb;
+
+    @include lg {
+        margin: 5rem;
+    }
+
+    @include md {
+        margin: 4rem;
+        padding: 1.5em;
+    }
+
+    @include sm {
+        margin: 2rem;
+
+    }
+
+    &__order-container {
+        border-bottom: 1px dashed $color-black;
+        margin-bottom: 1rem;
+
+        &:last-of-type {
+            margin-bottom: 0;
+            border: none;
+        }
+    }
+
+    &__flex-container {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 1.5rem 0;
+
+    }
+
+
+    &__img-container {
+        max-width: 350px;
+        margin-top: 6rem;
+        margin-bottom: 1rem;
+
+        @include md {
+            margin-top: 3rem;
+
+            max-width: 250px;
+
+        }
+
+    }
+
+
+    &__order-title {
+        color: $color-black;
+        font-size: 1.625rem;
+        font-weight: bold;
+        margin: 0rem;
+
+        @include md {
+            font-size: 1.25rem;
+        }
+    }
+
+    &__order-description {
+        color: $color-light-gray;
+        font-size: 1.125rem;
+        font-weight: 500;
+        margin: 0;
+
+
+        @include sm {
+            font-size: 1rem;
+        }
+
+    }
+
+    &__order-total {
+        color: $color-black;
+        font-size: 1.25rem;
+        font-weight: bold;
+
+        @include md {
+            font-size: 1rem;
+        }
+    }
+
+
+    &__img {
+        width: 60px;
+
+        @include sm {
+            width: 50px;
+
+        }
+    }
+
+
+    &__message {
+        color: $color-light-gray;
+        font-size: 1.5rem;
+        font-weight: 500;
+        margin-bottom: 2rem;
+        text-align: center;
+
+        @include md {
+            font-size: 1.25rem;
+        }
+
+        @include sm {
+            font-size: 1rem;
+        }
+
+    }
+
+
+}

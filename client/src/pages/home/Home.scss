@@ -1,0 +1,74 @@
+@import "../../styles/variables.scss";
+
+
+.p-home {
+    margin: 6rem;
+    padding: 2em;
+    border-radius: 50px;
+    box-shadow: 15px 20px 50px 15px #b2c2dceb;
+
+    @include lg {
+        margin: 5rem;
+    }
+
+    @include md {
+        margin: 4rem;
+        padding: 1.5em;
+    }
+
+    @include sm {
+        margin: 2rem;
+
+    }
+
+    &__button {
+        color: $color-blue;
+        font-size: 1.125rem;
+        padding: 0;
+        border: none;
+        background: none;
+        transition: 250ms;
+
+        &:hover {
+            cursor: pointer;
+            opacity: .75;
+        }
+
+        @include md {
+            font-size: 1rem;
+        }
+
+        @include sm {
+            font-size: .875rem;
+        }
+    }
+
+
+    &__flex-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__total {
+        color: $color-black;
+        font-size: 1.5rem;
+        font-weight: bold;
+
+        @include md {
+            font-size: 1.25rem;
+        }
+    }
+
+    &__price {
+        color: $color-black;
+        font-size: 1.75rem;
+        font-weight: bold;
+
+        @include md {
+            font-size: 1.5rem;
+        }
+
+
+    }
+}
